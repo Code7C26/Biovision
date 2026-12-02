@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GRANEX · Gestión agrícola</title>
-  <meta name="description" content="GRANEX reúne clima y alertas, monitoreo satelital de lotes, cotizaciones de granos y una calculadora de márgenes en una sola app para el productor argentino.">
-  <meta name="theme-color" content="#047857">
-  <meta property="og:title" content="GRANEX: la herramienta integral para la gestión agrícola">
-  <meta property="og:description" content="Clima, satélite, mercado y márgenes en una sola app para el campo argentino.">
+  <title>GRANEX · Gestión agrícola · Biovisión</title>
+  <meta name="description" content="GRANEX reúne clima y pulverización, monitoreo satelital con Sentinel-2, pizarra de Rosario y A3 Mercados, calculadora de márgenes y agenda de campaña en una sola plataforma de Biovisión.">
+  <meta name="theme-color" content="#0d1f18">
+  <meta property="og:title" content="GRANEX · Toda la inteligencia de tu campo en una sola plataforma">
+  <meta property="og:description" content="Un producto de Biovisión · Córdoba. Clima, satélite, mercado, calculadora y agenda para el productor argentino.">
   <meta property="og:image" content="img/hero-bg.jpg">
   <link rel="icon" href="img/satelital.jpg">
 
@@ -23,17 +23,17 @@
         extend: {
           colors: {
             agro: {
-              50: '#f0fdf4',
-              100: '#dcfce7',
-              200: '#bbf7d0',
-              300: '#86efac',
-              400: '#4ade80',
-              500: '#22c55e',
-              600: '#16a34a',
-              700: '#15803d',
-              800: '#166534',
-              900: '#14532d',
-              950: '#052e16',
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              200: '#a7f3d0',
+              300: '#6ee7b7',
+              400: '#34d399',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#0d1f18',
+              950: '#07130e',
             },
             trigo: {
               300: '#fde047',
@@ -41,10 +41,10 @@
               500: '#eab308',
               600: '#ca8a04',
             },
-            tinta: '#0f172a',
-            gris: '#64748b',
-            pasto: '#f8fafc',
-            cielo: '#0284c7'
+            tinta: '#f4f9f6',
+            gris: '#a7bfb3',
+            pasto: '#07130e',
+            cielo: '#10b981'
           }
         }
       }
@@ -53,7 +53,7 @@
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
-<body class="font-sans bg-slate-900 text-slate-100">
+<body class="font-sans bg-[#07130e] text-[#f4f9f6] selection:bg-agro-500/30 selection:text-agro-300">
 
   <!-- Íconos de granos SVG -->
   <svg width="0" height="0" class="absolute" aria-hidden="true">
@@ -66,18 +66,19 @@
 
   <!-- Encabezado -->
   <header id="encabezado" class="fixed inset-x-0 top-3 z-50 px-3 sm:px-6">
-    <nav id="barra-nav" class="mx-auto flex h-14 max-w-6xl items-center justify-between rounded-full border border-slate-700 bg-slate-900/80 pl-4 pr-3 backdrop-blur-xl" aria-label="Principal">
+    <nav id="barra-nav" class="mx-auto flex h-14 max-w-6xl items-center justify-between rounded-full border border-[#1f3f31] bg-[#0d1f18]/90 pl-4 pr-3 backdrop-blur-xl" aria-label="Principal">
       <a href="#inicio" class="flex items-center gap-2.5">
-        <span class="font-display text-lg font-extrabold tracking-[.08em] text-agro-400">🌾 GRANEX</span>
+        <span class="font-display text-lg font-extrabold tracking-[.08em] text-agro-400">GRANEX</span>
+        <span class="hidden sm:inline text-xs font-medium text-[#a7bfb3]">· Biovisión</span>
       </a>
-      <div class="hidden items-center gap-1 text-sm font-medium text-slate-300 md:flex">
-        <a href="#modulos" class="rounded-full px-4 py-2 transition hover:bg-slate-800 hover:text-agro-400">Módulos</a>
-        <a href="#caracteristicas" class="rounded-full px-4 py-2 transition hover:bg-slate-800 hover:text-agro-400">Características</a>
-        <a href="#capturas" class="rounded-full px-4 py-2 transition hover:bg-slate-800 hover:text-agro-400">Capturas</a>
-        <a href="#preguntas" class="rounded-full px-4 py-2 transition hover:bg-slate-800 hover:text-agro-400">Preguntas</a>
+      <div class="hidden items-center gap-1 text-sm font-medium text-[#a7bfb3] md:flex">
+        <a href="#modulos" class="rounded-full px-4 py-2 transition hover:bg-[#132b21] hover:text-agro-400">Secciones</a>
+        <a href="#caracteristicas" class="rounded-full px-4 py-2 transition hover:bg-[#132b21] hover:text-agro-400">Offline y datos</a>
+        <a href="#arquitectura" class="rounded-full px-4 py-2 transition hover:bg-[#132b21] hover:text-agro-400">Arquitectura</a>
+        <a href="#preguntas" class="rounded-full px-4 py-2 transition hover:bg-[#132b21] hover:text-agro-400">Preguntas</a>
       </div>
-      <a href="#descargar" class="hidden items-center gap-2 rounded-full bg-agro-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-agro-500 md:inline-flex">
-        Descargar
+      <a href="#descargar" class="hidden items-center gap-2 rounded-full bg-agro-500 px-5 py-2 text-sm font-bold text-[#05120c] transition hover:bg-agro-400 md:inline-flex">
+        Android y Web
         <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 5v12m0 0-5-5m5 5 5-5"/></svg>
       </a>
     </nav>
@@ -85,255 +86,333 @@
 
   <main>
     <!-- Hero Section -->
-    <section id="inicio" class="relative overflow-hidden pt-28 sm:pt-36 pb-20 bg-cover bg-center" style="background-image: linear-gradient(to bottom, rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), url('img/hero-bg.jpg');">
-      <div class="relative mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1.05fr_.95fr] lg:gap-6">
+    <section id="inicio" class="relative overflow-hidden pt-28 sm:pt-36 pb-20 bg-cover bg-center" style="background-image: linear-gradient(to bottom, rgba(7, 19, 14, 0.78), rgba(7, 19, 14, 0.96)), url('img/hero-bg.jpg');">
+      <div class="relative mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1.08fr_.92fr] lg:gap-8">
         <div>
-          <a href="#modulos" class="inline-flex items-center gap-2 rounded-full border border-agro-500/30 bg-slate-800/80 py-1 pl-1 pr-3 text-xs font-medium text-slate-200 backdrop-blur">
-            <span class="rounded-full bg-agro-600 px-2 py-0.5 text-[11px] font-semibold text-white">Nuevo</span>
-            Prescripciones de dosis variable con Sentinel-2
+          <a href="#modulos" class="inline-flex items-center gap-2 rounded-full border border-agro-500/35 bg-[#0d1f18]/90 py-1 pl-1.5 pr-3 text-xs font-medium text-[#f4f9f6] backdrop-blur">
+            <span class="rounded-full bg-agro-500 px-2.5 py-0.5 text-[11px] font-bold text-[#05120c]">Ya disponible</span>
+            Un producto de Biovisión · Córdoba · Android y Web
           </a>
 
-          <h1 class="mt-6 font-display text-4xl font-extrabold tracking-tight text-white sm:text-6xl lg:text-[3.8rem]">
-            GRANEX: la herramienta integral para la <span class="text-agro-400">gestión agrícola</span>
+          <h1 class="mt-6 font-display text-4xl font-extrabold tracking-tight text-white sm:text-6xl lg:text-[3.6rem]">
+            Toda la inteligencia de tu campo en <span class="text-agro-400">una sola plataforma</span>
           </h1>
 
-          <p class="mt-6 max-w-xl text-lg text-slate-300">
-            Clima y alertas, monitoreo satelital de tus lotes, precios de pizarra y futuros, y márgenes por hectárea. Todo en una app pensada para usarse en el campo.
+          <p class="mt-6 max-w-xl text-lg text-[#a7bfb3]">
+            Clima y ventana de pulverización, monitoreo satelital con Sentinel-2, pizarra de Rosario, futuros de A3 Mercados, calculadora de márgenes y agenda de campaña. Hecha para el agro argentino, con o sin señal en el lote.
           </p>
 
-          <div id="descargar" class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-            <a href="#" download class="inline-flex items-center justify-center gap-3 rounded-2xl bg-agro-600 px-6 py-4 font-semibold text-white shadow-lg transition hover:bg-agro-500">
-              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-              <span>Descargar APK</span>
+          <div id="descargar" class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:flex-wrap">
+            <a href="#" download class="inline-flex items-center justify-center gap-2.5 rounded-2xl bg-agro-500 px-6 py-3.5 font-bold text-[#05120c] shadow-lg transition hover:bg-agro-400">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+              <span>App Android (APK)</span>
+            </a>
+            <a href="#modulos" class="inline-flex items-center justify-center gap-2 rounded-2xl border border-[#1f3f31] bg-[#0d1f18]/90 px-6 py-3.5 font-semibold text-[#f4f9f6] transition hover:border-agro-400 hover:text-agro-400">
+              <span>Recorrer las 5 secciones</span>
             </a>
           </div>
         </div>
 
-        <!-- Previsualización / Celular -->
-        <div class="relative mx-auto w-full max-w-[340px]">
-          <div class="rounded-[3rem] border-8 border-slate-700 bg-slate-800 p-2 shadow-2xl">
-            <div class="overflow-hidden rounded-[2.2rem] bg-slate-900 p-4">
-              <p class="text-xs text-agro-400 font-bold mb-1">🟢 GRANEX LIVE</p>
-              <p class="text-lg font-bold text-white mb-3">Rosario, Santa Fe · 18°C</p>
-              <div class="bg-slate-800 rounded-xl p-3 mb-2 text-xs">
-                <p class="text-slate-300 font-semibold">Dólar oficial: $1.050</p>
+        <!-- Resumen de Inicio / Panel -->
+        <div class="relative mx-auto w-full max-w-[360px]">
+          <div class="rounded-[2.4rem] border border-[#1f3f31] bg-[#0d1f18]/95 p-5 shadow-2xl backdrop-blur-xl">
+            <div class="flex items-center justify-between border-b border-[#1f3f31] pb-3.5">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-agro-400">01 · Inicio</p>
+                <p class="text-base font-bold text-white">Estancia · Hoy en el lote</p>
               </div>
-              <div class="bg-slate-800 rounded-xl p-3 text-xs">
-                <p class="text-agro-400 font-semibold mb-1">Pizarra Rosario</p>
-                <p>Soy: US$ 300/t | Maíz: US$ 182/t</p>
+              <span class="rounded-full bg-agro-800/80 px-2.5 py-1 text-xs font-semibold text-agro-300 border border-agro-500/30">
+                Offline ready
+              </span>
+            </div>
+
+            <div class="mt-4 rounded-2xl border border-[#1f3f31] bg-[#07130e] p-4">
+              <div class="flex items-baseline justify-between">
+                <span class="text-xs text-[#a7bfb3]">Clima y pulverización</span>
+                <span class="text-2xl font-extrabold text-white">18°</span>
               </div>
+              <p class="mt-1 text-xs text-[#a7bfb3]">Ventana de aplicación con viento, lluvia y delta T</p>
+            </div>
+
+            <div class="mt-3 rounded-2xl border border-[#1f3f31] bg-[#07130e] p-4">
+              <div class="flex items-center justify-between text-xs text-[#a7bfb3] mb-2">
+                <span>Pizarra Rosario · US$/t</span>
+                <span class="text-agro-400 font-semibold">Dólar y futuros</span>
+              </div>
+              <div class="grid grid-cols-3 gap-2 text-center">
+                <div class="rounded-xl bg-[#10261d] p-2">
+                  <p class="text-[11px] text-[#a7bfb3]">Soja</p>
+                  <p class="text-sm font-bold text-white">357</p>
+                </div>
+                <div class="rounded-xl bg-[#10261d] p-2">
+                  <p class="text-[11px] text-[#a7bfb3]">Maíz</p>
+                  <p class="text-sm font-bold text-white">170</p>
+                </div>
+                <div class="rounded-xl bg-[#10261d] p-2">
+                  <p class="text-[11px] text-[#a7bfb3]">Trigo</p>
+                  <p class="text-sm font-bold text-white">183</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-3 flex items-center justify-between rounded-xl bg-[#10261d] px-3.5 py-2.5 text-xs text-[#a7bfb3]">
+              <span>Pesos, quintales y retenciones</span>
+              <span class="font-semibold text-agro-400">5 secciones</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Cifras -->
-    <section class="border-y border-slate-800 bg-slate-900/50" aria-label="GRANEX en números">
-      <dl class="mx-auto grid max-w-6xl grid-cols-2 divide-slate-800 px-4 sm:px-6 lg:grid-cols-4 lg:divide-x">
+    <!-- Cifras clave -->
+    <section class="border-y border-[#1f3f31] bg-[#0d1f18]" aria-label="GRANEX en números">
+      <dl class="mx-auto grid max-w-6xl grid-cols-2 divide-[#1f3f31] px-4 sm:px-6 lg:grid-cols-4 lg:divide-x">
         <div class="flex flex-col-reverse px-2 py-8 sm:px-6">
-          <dt class="mt-1 text-sm text-slate-400">granos con pizarra diaria de Rosario</dt>
+          <dt class="mt-1 text-sm text-[#a7bfb3]">secciones integradas: Inicio, Clima, Campo, Mercado y Agenda</dt>
           <dd class="text-4xl font-extrabold text-agro-400 sm:text-5xl">5</dd>
         </div>
         <div class="flex flex-col-reverse px-2 py-8 sm:px-6">
-          <dt class="mt-1 text-sm text-slate-400">índices satelitales: NDVI, NDRE, GNDVI y NDWI</dt>
-          <dd class="text-4xl font-extrabold text-agro-400 sm:text-5xl">4</dd>
+          <dt class="mt-1 text-sm text-[#a7bfb3]">índices satelitales Sentinel-2 a 10 m: NDVI, NDRE y GNDVI</dt>
+          <dd class="text-4xl font-extrabold text-agro-400 sm:text-5xl">10m</dd>
         </div>
         <div class="flex flex-col-reverse px-2 py-8 sm:px-6">
-          <dt class="mt-1 text-sm text-slate-400">medios de noticias agro y económicas</dt>
-          <dd class="text-4xl font-extrabold text-agro-400 sm:text-5xl">10</dd>
+          <dt class="mt-1 text-sm text-[#a7bfb3]">medios del agro argentino reunidos sin notas patrocinadas</dt>
+          <dd class="text-4xl font-extrabold text-agro-400 sm:text-5xl">8</dd>
         </div>
         <div class="flex flex-col-reverse px-2 py-8 sm:px-6">
-          <dt class="mt-1 text-sm text-slate-400">formatos de prescripción para tu monitor</dt>
-          <dd class="text-4xl font-extrabold text-agro-400 sm:text-5xl">3</dd>
+          <dt class="mt-1 text-sm text-[#a7bfb3]">tablas PostgreSQL 17 + PostGIS con RLS por productor</dt>
+          <dd class="text-4xl font-extrabold text-agro-400 sm:text-5xl">7</dd>
         </div>
       </dl>
     </section>
 
-    <!-- Módulos principales (Bento Grid completo) -->
-    <section id="modulos" class="py-24 sm:py-32 bg-slate-900">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6">
-        <div class="mx-auto max-w-2xl text-center">
-          <p class="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-agro-400">Módulos principales</p>
-          <h2 class="mt-4 text-3xl font-extrabold tracking-tight sm:text-[2.75rem] text-white">Lo que necesitás para decidir, en el bolsillo</h2>
-          <p class="mt-5 text-lg text-slate-400">Mirás el clima, revisás el lote, chequeás el precio y hacés la cuenta, sin saltar entre cinco apps.</p>
-        </div>
-
-        <div class="mt-16 grid gap-6 lg:grid-cols-6">
-
-          <!-- Satélite -->
-          <article class="rounded-[1.75rem] border border-slate-800 bg-slate-800/60 p-7 lg:col-span-4 overflow-hidden">
-            <div class="grid h-full md:grid-cols-[1fr_1.15fr] gap-6 items-center">
-              <div>
-                <span class="inline-flex items-center gap-2 rounded-full bg-agro-950 px-3 py-1 text-xs font-semibold text-agro-400 border border-agro-800">
-                  🛰️ NDVI · Sentinel-2
-                </span>
-                <h3 class="mt-4 text-2xl font-bold text-white">Monitoreo Satelital</h3>
-                <p class="mt-3 text-slate-400 text-sm">Dibujá tus lotes sobre el mapa y seguí su vigor con imágenes reales de alta precisión.</p>
-                <ul class="mt-4 space-y-2 text-xs text-slate-300">
-                  <li>✔ Escaneo con Sentinel-2 a 10m: zonas y comparación</li>
-                  <li>✔ Zonas de manejo: NDVI, NDRE o GNDVI</li>
-                  <li>✔ Prescripciones para Cuffia, FGS y Altina</li>
-                </ul>
-              </div>
-              <div class="rounded-2xl overflow-hidden border border-slate-700">
-                <img src="img/satelital.jpg" alt="Monitoreo Satelital" class="w-full h-48 object-cover">
-              </div>
-            </div>
-          </article>
-
-          <!-- Clima -->
-          <article class="rounded-[1.75rem] border border-slate-800 bg-slate-800/60 p-7 lg:col-span-2 flex flex-col justify-between">
-            <div>
-              <span class="text-2xl">⛅</span>
-              <h3 class="mt-4 text-xl font-bold text-white">Clima y Alertas</h3>
-              <p class="mt-2 text-slate-400 text-sm">Pronóstico, radar y viento por localidad, con avisos de helada y lluvia.</p>
-            </div>
-            <div class="mt-6 rounded-xl bg-slate-900 p-3 border border-slate-700 text-xs text-sky-400 font-medium">
-              ⚠️ Helada probable el jueves a la madrugada
-            </div>
-          </article>
-
-          <!-- Mercado -->
-          <article class="rounded-[1.75rem] border border-slate-800 bg-slate-800/60 p-7 lg:col-span-3">
-            <div class="flex items-center gap-3 mb-3">
-              <span class="text-2xl">📊</span>
-              <h3 class="text-xl font-bold text-white">Cotizaciones de Mercado</h3>
-            </div>
-            <p class="text-slate-400 text-sm mb-4">Pizarra de Rosario con historial en dólares, futuros MATba-ROFEX y noticias del sector.</p>
-            <div class="rounded-xl overflow-hidden border border-slate-700 mb-4">
-              <img src="img/finanzas.jpg" alt="Finanzas y Mercado" class="w-full h-36 object-cover">
-            </div>
-            <div class="flex flex-wrap gap-2 text-xs">
-              <span class="bg-slate-900 px-3 py-1 rounded-full border border-slate-700">Soja US$ 300/t</span>
-              <span class="bg-slate-900 px-3 py-1 rounded-full border border-slate-700">Maíz US$ 182/t</span>
-            </div>
-          </article>
-
-          <!-- Calculadora -->
-          <article class="rounded-[1.75rem] border border-slate-800 bg-slate-800/60 p-7 lg:col-span-3">
-            <div class="flex items-center gap-3 mb-3">
-              <span class="text-2xl">🧮</span>
-              <h3 class="text-xl font-bold text-white">Calculadora de Rendimientos</h3>
-            </div>
-            <p class="text-slate-400 text-sm mb-4">Margen bruto, neto y rinde de indiferencia por hectárea con costos precargados.</p>
-            <div class="rounded-xl overflow-hidden border border-slate-700 mb-4">
-              <img src="img/maiz.jpg" alt="Calculadora de Rendimientos" class="w-full h-36 object-cover">
-            </div>
-            <div class="grid grid-cols-2 gap-3 text-center text-xs bg-slate-900 p-3 rounded-xl border border-slate-700">
-              <div>
-                <p class="text-slate-400">Margen bruto</p>
-                <p class="text-agro-400 font-bold text-sm">US$ 448</p>
-              </div>
-              <div>
-                <p class="text-slate-400">Margen neto</p>
-                <p class="text-agro-400 font-bold text-sm">US$ 202</p>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Cómo empezar / Pasos -->
-    <section class="bg-slate-950 py-24 border-t border-slate-800">
+    <!-- El problema y la solución -->
+    <section class="py-20 bg-[#07130e]">
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
         <div class="max-w-2xl">
-          <p class="text-sm font-semibold uppercase tracking-wider text-agro-400">Cómo empezar</p>
-          <h2 class="mt-4 text-3xl font-extrabold text-white sm:text-4xl">En el campo en tres pasos</h2>
+          <p class="text-sm font-semibold uppercase tracking-wider text-agro-400">01 · Qué es GRANEX</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+            Cinco apps distintas para una sola decisión, y sin señal en el lote
+          </h2>
+          <p class="mt-4 text-[#a7bfb3]">
+            Clima de ciudad, cotizaciones sueltas, mapas desconectados, planillas que en el campo no abren y falta de conectividad justo donde se toman las decisiones. GRANEX reúne todo en una sola herramienta.
+          </p>
         </div>
-        <ol class="mt-12 grid gap-8 md:grid-cols-3">
-          <li class="rounded-2xl border border-slate-800 bg-slate-900 p-6">
-            <span class="grid h-10 w-10 place-items-center rounded-xl bg-agro-600 font-bold text-white mb-4">1</span>
-            <h3 class="text-lg font-bold text-white">Instalá GRANEX</h3>
-            <p class="mt-2 text-sm text-slate-400">Descargá el APK o instalala desde Google Play sin cuenta obligatoria.</p>
-          </li>
-          <li class="rounded-2xl border border-slate-800 bg-slate-900 p-6">
-            <span class="grid h-10 w-10 place-items-center rounded-xl bg-agro-600 font-bold text-white mb-4">2</span>
-            <h3 class="text-lg font-bold text-white">Dibujá tus lotes</h3>
-            <p class="mt-2 text-sm text-slate-400">Marcá las esquinas en el mapa. GRANEX calcula superficie y busca los índices.</p>
-          </li>
-          <li class="rounded-2xl border border-slate-800 bg-slate-900 p-6">
-            <span class="grid h-10 w-10 place-items-center rounded-xl bg-agro-600 font-bold text-white mb-4">3</span>
-            <h3 class="text-lg font-bold text-white">Configurá tus alertas</h3>
-            <p class="mt-2 text-sm text-slate-400">Elegí umbrales de helada y mercado para recibir avisos automáticos.</p>
-          </li>
-        </ol>
+
+        <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-2xl border border-[#1f3f31] bg-[#0d1f18] p-5">
+            <p class="text-xs font-bold uppercase tracking-wider text-agro-400">Integral</p>
+            <h3 class="mt-2 text-lg font-bold text-white">Todo tu campo en un lugar</h3>
+            <p class="mt-1.5 text-sm text-[#a7bfb3]">Mercado, satélite, clima, noticias y gastos de campaña en una sola app.</p>
+          </div>
+          <div class="rounded-2xl border border-[#1f3f31] bg-[#0d1f18] p-5">
+            <p class="text-xs font-bold uppercase tracking-wider text-agro-400">Agro argentino</p>
+            <h3 class="mt-2 text-lg font-bold text-white">Unidades y mercados locales</h3>
+            <p class="mt-1.5 text-sm text-[#a7bfb3]">Pesos, quintales, pizarra de Rosario, futuros A3 Mercados y retenciones.</p>
+          </div>
+          <div class="rounded-2xl border border-[#1f3f31] bg-[#0d1f18] p-5">
+            <p class="text-xs font-bold uppercase tracking-wider text-agro-400">Sin señal</p>
+            <h3 class="mt-2 text-lg font-bold text-white">Cargás en el lote, sincroniza después</h3>
+            <p class="mt-1.5 text-sm text-[#a7bfb3]">Trabajá sin conexión en el celular o la web y sincronizá automáticamente al volver la señal.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Características clave -->
-    <section id="caracteristicas" class="py-24 bg-slate-900 border-t border-slate-800">
+    <!-- Secciones de la app en vivo -->
+    <section id="modulos" class="py-24 sm:py-28 bg-[#0d1f18] border-y border-[#1f3f31]">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-sm font-semibold uppercase tracking-wider text-agro-400">03 · La app en vivo</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-[2.6rem] text-white">
+            Cinco secciones pensadas para el día en el campo
+          </h2>
+          <p class="mt-4 text-base text-[#a7bfb3]">
+            De la mañana a la noche: pulverización, escaneo satelital, pizarra y márgenes, agenda de gastos y novedades del sector.
+          </p>
+        </div>
+
+        <div class="mt-14 grid gap-6 lg:grid-cols-6">
+
+          <!-- 01 Inicio + 03 Campo -->
+          <article class="rounded-[1.75rem] border border-[#1f3f31] bg-[#07130e] p-7 lg:col-span-4 overflow-hidden">
+            <div class="grid h-full md:grid-cols-[1.05fr_1fr] gap-6 items-center">
+              <div>
+                <span class="inline-flex items-center gap-2 rounded-full bg-[#10261d] px-3 py-1 text-xs font-semibold text-agro-400 border border-[#1f3f31]">
+                  01 Inicio · 03 Campo · Sentinel-2
+                </span>
+                <h3 class="mt-4 text-2xl font-bold text-white">Lotes en el mapa y escaneo satelital</h3>
+                <p class="mt-3 text-sm text-[#a7bfb3]">
+                  Dibujá tu lote tocando esquinas, con GPS o detección, y consultá imágenes Sentinel-2 cada 2 o 3 días con píxeles de 10 m y % de nubes.
+                </p>
+                <ul class="mt-4 space-y-2 text-xs text-[#f4f9f6]">
+                  <li>• Índices NDVI, NDRE y GNDVI, foto del día y relieve</li>
+                  <li>• Zonas de vigor bajo, medio y alto en hectáreas y %</li>
+                  <li>• Comparación entre fechas y prescripciones para monitor</li>
+                </ul>
+              </div>
+              <div class="rounded-2xl overflow-hidden border border-[#1f3f31] bg-[#0d1f18]">
+                <img src="img/satelital.jpg" alt="Monitoreo satelital de lotes en GRANEX" class="w-full h-52 object-cover">
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 Clima -->
+          <article class="rounded-[1.75rem] border border-[#1f3f31] bg-[#07130e] p-7 lg:col-span-2 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-agro-400">02 · Clima</span>
+              <h3 class="mt-2 text-xl font-bold text-white">El clima de tu lote</h3>
+              <p class="mt-2 text-sm text-[#a7bfb3]">
+                Ventana de pulverización hora por hora con viento y delta T, riesgo de heladas, balance hídrico contra ETO y estaciones Davis, Ecowitt o Metos.
+              </p>
+            </div>
+            <div class="mt-6 rounded-xl bg-[#10261d] p-3.5 border border-[#1f3f31] text-xs text-agro-300 font-medium">
+              Ventana de aplicación · Heladas · Balance hídrico (30d / 7d)
+            </div>
+          </article>
+
+          <!-- 04 Mercado y Calculadora -->
+          <article class="rounded-[1.75rem] border border-[#1f3f31] bg-[#07130e] p-7 lg:col-span-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-agro-400">04 · Mercado y Calculadora</span>
+            <h3 class="mt-2 text-xl font-bold text-white">Pizarra Rosario, futuros y márgenes</h3>
+            <p class="mt-2 text-sm text-[#a7bfb3] mb-4">
+              Cotizaciones de soja, maíz, trigo, girasol y sorgo, futuros de A3 Mercados, tipos de dólar e historial, más calculadora en toneladas o quintales con retenciones y costos por hectárea.
+            </p>
+            <div class="rounded-xl overflow-hidden border border-[#1f3f31] mb-4">
+              <img src="img/finanzas.jpg" alt="Cotizaciones de mercado y calculadora GRANEX" class="w-full h-36 object-cover">
+            </div>
+            <div class="flex flex-wrap gap-2 text-xs text-agro-300">
+              <span class="bg-[#10261d] px-3 py-1 rounded-full border border-[#1f3f31]">Toneladas y quintales</span>
+              <span class="bg-[#10261d] px-3 py-1 rounded-full border border-[#1f3f31]">Margen bruto y neto</span>
+            </div>
+          </article>
+
+          <!-- 05 Agenda y Novedades -->
+          <article class="rounded-[1.75rem] border border-[#1f3f31] bg-[#07130e] p-7 lg:col-span-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-agro-400">05 · Agenda y Novedades</span>
+            <h3 class="mt-2 text-xl font-bold text-white">Gastos de campaña y noticias del agro</h3>
+            <p class="mt-2 text-sm text-[#a7bfb3] mb-4">
+              Registrá semillas, fertilizantes, fitosanitarios, labores o combustible en US$ o $, controlá vencimientos y costos por hectárea, y leé 8 medios del sector sin notas patrocinadas.
+            </p>
+            <div class="rounded-xl overflow-hidden border border-[#1f3f31] mb-4">
+              <img src="img/maiz.jpg" alt="Agenda de campaña y cultivos en GRANEX" class="w-full h-36 object-cover">
+            </div>
+            <div class="grid grid-cols-2 gap-3 text-center text-xs bg-[#10261d] p-3 rounded-xl border border-[#1f3f31]">
+              <div>
+                <p class="text-[#a7bfb3]">Campaña</p>
+                <p class="text-agro-400 font-bold text-sm">Gastos, stock y lote</p>
+              </div>
+              <div>
+                <p class="text-[#a7bfb3]">Sector</p>
+                <p class="text-agro-400 font-bold text-sm">8 medios sin pauta</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Un día con GRANEX / Offline y Privacidad -->
+    <section id="caracteristicas" class="py-24 bg-[#07130e]">
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
         <div class="grid gap-12 lg:grid-cols-2 items-center">
           <div>
-            <span class="text-sm font-semibold uppercase text-agro-400">Sin conexión</span>
-            <h2 class="mt-2 text-3xl font-extrabold text-white sm:text-4xl">Pensada para donde no llega la señal</h2>
-            <p class="mt-4 text-slate-400 leading-relaxed">
-              En el lote no siempre hay 4G. GRANEX guarda lo importante en el teléfono, protege tus credenciales con seguridad avanzada y responde rápido en equipos comunes.
+            <span class="text-sm font-semibold uppercase tracking-wider text-agro-400">Offline · Privacidad y fuentes</span>
+            <h2 class="mt-2 text-3xl font-extrabold text-white sm:text-4xl">Pensada para el campo real y 100% privada</h2>
+            <p class="mt-4 text-[#a7bfb3] leading-relaxed">
+              Sin señal cargás y consultás igual: los cambios se guardan localmente y se sincronizan al volver la conexión. Cada productor ve solo lo suyo, sin publicidad ni venta de datos.
             </p>
+            <div class="mt-6 grid grid-cols-2 gap-3 text-xs">
+              <div class="rounded-xl border border-[#1f3f31] bg-[#0d1f18] p-3.5">
+                <p class="font-bold text-white">06:00 · Pulverización</p>
+                <p class="mt-1 text-[#a7bfb3]">Ventana con viento y delta T.</p>
+              </div>
+              <div class="rounded-xl border border-[#1f3f31] bg-[#0d1f18] p-3.5">
+                <p class="font-bold text-white">09:00 · En el lote sin señal</p>
+                <p class="mt-1 text-[#a7bfb3]">Anotás en Agenda y sincroniza luego.</p>
+              </div>
+              <div class="rounded-xl border border-[#1f3f31] bg-[#0d1f18] p-3.5">
+                <p class="font-bold text-white">12:00 · ¿Vendo o espero?</p>
+                <p class="mt-1 text-[#a7bfb3]">Pizarra, dólar y margen por ha.</p>
+              </div>
+              <div class="rounded-xl border border-[#1f3f31] bg-[#0d1f18] p-3.5">
+                <p class="font-bold text-white">16:00 · Prescripción lista</p>
+                <p class="mt-1 text-[#a7bfb3]">NDVI, zonas y archivo para monitor.</p>
+              </div>
+            </div>
           </div>
-          <div class="rounded-3xl overflow-hidden border border-slate-800 shadow-2xl">
-            <img src="img/suelo.jpg" alt="Trabajo en el campo" class="w-full h-80 object-cover">
+          <div class="rounded-3xl overflow-hidden border border-[#1f3f31] bg-[#0d1f18] shadow-2xl">
+            <img src="img/suelo.jpg" alt="Trabajo agrícola en el lote" class="w-full h-80 object-cover">
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Capturas de pantalla -->
-    <section id="capturas" class="py-24 bg-slate-950 border-t border-slate-800 text-center">
+    <!-- Arquitectura y fuentes (Paso 4 / Anexo) -->
+    <section id="arquitectura" class="py-24 bg-[#0d1f18] border-y border-[#1f3f31]">
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
-        <p class="text-sm font-semibold uppercase tracking-wider text-agro-400">Capturas</p>
-        <h2 class="mt-2 text-3xl font-extrabold text-white">Así se ve la interfaz</h2>
-        <div class="mt-12 grid gap-6 sm:grid-cols-3">
-          <div class="rounded-2xl overflow-hidden border border-slate-800 bg-slate-900 p-4">
-            <img src="img/satelital.jpg" alt="Captura Satelital" class="rounded-xl h-64 w-full object-cover mb-3">
-            <p class="text-sm font-bold text-white">Monitoreo de Lotes</p>
+        <div class="max-w-2xl">
+          <p class="text-sm font-semibold uppercase tracking-wider text-agro-400">04 · Cómo está hecha</p>
+          <h2 class="mt-2 text-3xl font-extrabold text-white sm:text-4xl">Arquitectura, seguridad y fuentes</h2>
+          <p class="mt-3 text-sm text-[#a7bfb3]">
+            Lógica compartida en Kotlin Multiplatform para Android y Web (WebAssembly), respaldada por Supabase (Auth, PostgreSQL 17 + PostGIS con RLS, Storage y Edge Functions) y fuentes verificadas.
+          </p>
+        </div>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+          <div class="rounded-2xl border border-[#1f3f31] bg-[#07130e] p-6">
+            <h3 class="text-base font-bold text-agro-400">Clientes y lógica común</h3>
+            <p class="mt-2 text-sm text-[#a7bfb3]">
+              App Android con Jetpack Compose y Material 3; Web (PWA) compilada a WebAssembly. Módulos <code class="text-agro-300">:shared</code>, <code class="text-agro-300">:app</code> y <code class="text-agro-300">:webApp</code> con patrón MVVM.
+            </p>
           </div>
-          <div class="rounded-2xl overflow-hidden border border-slate-800 bg-slate-900 p-4">
-            <img src="img/finanzas.jpg" alt="Captura Finanzas" class="rounded-xl h-64 w-full object-cover mb-3">
-            <p class="text-sm font-bold text-white">Finanzas y Divisas</p>
+          <div class="rounded-2xl border border-[#1f3f31] bg-[#07130e] p-6">
+            <h3 class="text-base font-bold text-agro-400">Backend y seguridad</h3>
+            <p class="mt-2 text-sm text-[#a7bfb3]">
+              PostgreSQL 17 + PostGIS con políticas RLS por usuario, secretos y claves de estaciones cifradas con AES-256-GCM en servidor y Android Keystore, sin exponer llaves sensibles al cliente.
+            </p>
           </div>
-          <div class="rounded-2xl overflow-hidden border border-slate-800 bg-slate-900 p-4">
-            <img src="img/maiz.jpg" alt="Captura Granos" class="rounded-xl h-64 w-full object-cover mb-3">
-            <p class="text-sm font-bold text-white">Mercado de Granos</p>
+          <div class="rounded-2xl border border-[#1f3f31] bg-[#07130e] p-6">
+            <h3 class="text-base font-bold text-agro-400">Fuentes de datos</h3>
+            <p class="mt-2 text-sm text-[#a7bfb3]">
+              Copernicus · ESA (Sentinel-2 y DEM), Open-Meteo, BCR Rosario, A3 Mercados, 8 medios agro por RSS y estaciones Davis, Ecowitt y Metos.
+            </p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Preguntas Frecuentes -->
-    <section id="preguntas" class="py-24 bg-slate-900 border-t border-slate-800">
+    <section id="preguntas" class="py-24 bg-[#07130e]">
       <div class="mx-auto max-w-6xl px-4 sm:px-6 grid gap-12 lg:grid-cols-[.8fr_1.2fr]">
         <div>
           <p class="text-sm font-semibold uppercase tracking-wider text-agro-400">Preguntas frecuentes</p>
           <h2 class="mt-2 text-3xl font-extrabold text-white">Lo que nos suelen preguntar</h2>
         </div>
         <div class="space-y-4">
-          <details class="rounded-xl border border-slate-800 bg-slate-800/50 p-5 open:bg-slate-800">
-            <summary class="font-bold text-white cursor-pointer">¿Necesito conexión a internet?</summary>
-            <p class="mt-2 text-sm text-slate-400">Para actualizar los datos sí. Sin señal seguís viendo lo último descargado: precios, índices y mapas.</p>
+          <details class="rounded-xl border border-[#1f3f31] bg-[#0d1f18] p-5 open:bg-[#10261d]">
+            <summary class="font-bold text-white cursor-pointer">¿Funciona sin conexión en el lote?</summary>
+            <p class="mt-2 text-sm text-[#a7bfb3]">Sí. Podés cargar y consultar lotes o gastos sin señal y se sincronizan automáticamente al volver la conexión.</p>
           </details>
-          <details class="rounded-xl border border-slate-800 bg-slate-800/50 p-5 open:bg-slate-800">
-            <summary class="font-bold text-white cursor-pointer">¿Dónde se guardan mis lotes?</summary>
-            <p class="mt-2 text-sm text-slate-400">En tu teléfono, en una base de datos local cifrada sin necesidad de crear cuenta obligatoria.</p>
+          <details class="rounded-xl border border-[#1f3f31] bg-[#0d1f18] p-5 open:bg-[#10261d]">
+            <summary class="font-bold text-white cursor-pointer">¿Quién puede ver mis lotes, gastos y estaciones?</summary>
+            <p class="mt-2 text-sm text-[#a7bfb3]">Solo vos. Cada usuario accede únicamente a sus propios datos mediante autenticación y políticas RLS en la base de datos.</p>
           </details>
-          <details class="rounded-xl border border-slate-800 bg-slate-800/50 p-5 open:bg-slate-800">
-            <summary class="font-bold text-white cursor-pointer">¿De dónde salen los índices satelitales?</summary>
-            <p class="mt-2 text-sm text-slate-400">Del satélite Sentinel-2 de la Agencia Espacial Europea (programa Copernicus) con píxeles de 10 metros.</p>
+          <details class="rounded-xl border border-[#1f3f31] bg-[#0d1f18] p-5 open:bg-[#10261d]">
+            <summary class="font-bold text-white cursor-pointer">¿De dónde salen los datos de satélite, clima y mercado?</summary>
+            <p class="mt-2 text-sm text-[#a7bfb3]">De Copernicus Sentinel-2 (ESA) para imágenes y relieve, Open-Meteo para pronóstico, y BCR Rosario y A3 Mercados para cotizaciones y futuros.</p>
           </details>
         </div>
       </div>
     </section>
-
   </main>
 
   <!-- Pie de página -->
-  <footer class="border-t border-slate-800 bg-slate-950 py-12 text-center text-xs text-slate-500">
+  <footer class="border-t border-[#1f3f31] bg-[#050d0a] py-12 text-center text-xs text-[#769486]">
     <div class="max-w-6xl mx-auto px-4">
-      <p class="text-agro-400 font-bold mb-2">🌾 GRANEX by Biovision</p>
-      <p>© 2026 GRANEX. Todos los derechos reservados. Datos de Open-Meteo, NASA y Copernicus.</p>
+      <p class="text-agro-400 font-bold mb-2">GRANEX · Un producto de Biovisión · Córdoba</p>
+      <p>© 2026 GRANEX · Biovisión. Fuentes: Copernicus Sentinel-2, Open-Meteo, BCR Rosario y A3 Mercados.</p>
     </div>
   </footer>
 
